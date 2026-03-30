@@ -7,16 +7,16 @@
 
 # Osio 2
 
-1. git push – yuboradi GitHub’ga  
-2. git status – holatni ko‘rsatadi  
-3. git checkout dipadaapa – branch almashtiradi  
-4. git branch -a – barcha branchlarni ko‘rsatadi  
+1. git push – lähettää tekemäni muutokset GitHubiin  
+2. git status – näyttää projektin nykyisen tilan  
+3. git checkout dipadaapa – siirtyy dipadaapa-haaraan  
+4. git branch -a – näyttää kaikki haarat  
 
 # Osio 3
 
-Pull request – bu o‘z branch’ingni boshqa branch bilan birlashtirish uchun so‘rov.
+Pull request on pyyntö yhdistää tekemäni muutokset toiseen haaraan. Sitä käytetään, jotta muut voivat tarkistaa koodin ennen yhdistämistä.
 
 # Osio 4
 
-Git – lokal version control  
-GitHub – internetda saqlash va ishlash uchun platformatest 
+Git on versionhallintajärjestelmä, joka toimii paikallisesti tietokoneella.  
+GitHub on verkkopalvelu, jossa projekteja voidaan tallentaa ja jakaa muiden kanssa.
