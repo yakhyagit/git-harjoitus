@@ -14,9 +14,9 @@
 
 # Osio 3
 
-Pull request on pyyntö yhdistää tekemäni muutokset toiseen haaraan. Sitä käytetään, jotta muut voivat tarkistaa koodin ennen yhdistämistä.
+Pull request on pyyntö yhdistää tekemäni muutokset toiseen haaraan.
 
 # Osio 4
 
-Git on versionhallintajärjestelmä, joka toimii paikallisesti tietokoneella.  
-GitHub on verkkopalvelu, jossa projekteja voidaan tallentaa ja jakaa muiden kanssa.
+Git on versionhallintajärjestelmä.  
+GitHub on verkkopalvelu projektien tallentamiseen.
